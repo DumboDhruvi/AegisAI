@@ -18,7 +18,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title="AegisAI Platform API",
         description="Enterprise AI Reliability, Evaluation, and Benchmarking Platform",
-        version="0.1.0",
+        version="1.0.0",
         docs_url="/docs",
         redoc_url="/redoc",
     )
@@ -38,7 +38,7 @@ def create_app() -> FastAPI:
         return {
             "status": "healthy",
             "environment": settings.environment,
-            "version": "0.1.0",
+            "version": "1.0.0",
         }
 
     # Include Routers
