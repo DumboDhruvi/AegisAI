@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AegisAI — AI Reliability &amp; Evaluation Platform</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #131b31;
+      --surface-alt: #1a2440;
+      --border: #263459;
+      --text: #e8eefc;
+      --muted: #9eb0d8;
+      --accent: #38bdf8;
+      --accent-2: #6366f1;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+    header {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--border);
+    }
+    .badge-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--accent);
+    }
+    .badge.ok { color: var(--ok); }
+    h1 {
+      font-size: clamp(2.2rem, 5vw, 3.3rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      background: linear-gradient(90deg, #ffffff, #93c5fd, #a5b4fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      max-width: 720px;
+      font-size: 1.12rem;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; opacity: 0.92; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #08111f;
+    }
+    .btn-secondary {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    section { padding: 52px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.65rem; margin-bottom: 12px; }
+    .lead { color: var(--muted); margin-bottom: 28px; max-width: 740px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .card h3 { font-size: 1.08rem; margin-bottom: 8px; color: #f8fafc; }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .code-block {
+      background: #070b17;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      overflow-x: auto;
+      font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      margin-top: 12px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    th { background: var(--surface-alt); color: #cbd5e1; font-weight: 600; }
+    td { color: var(--muted); }
+    td code {
+      background: #070b17;
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 0.85rem;
+    }
+    footer {
+      padding: 36px 0 48px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="badge-row">
+        <span class="badge ok">v1.0.0 Released</span>
+        <span class="badge">Python 3.10+</span>
+        <span class="badge">FastAPI + Streamlit</span>
+        <span class="badge">MIT License</span>
+        <span class="badge">Offline-Ready Demo</span>
+      </div>
+      <h1>AegisAI</h1>
+      <p class="subtitle">
+        Enterprise AI Reliability &amp; Evaluation Platform for RAG and agentic AI systems.
+        Validate evaluation datasets, run modular retrieval pipelines, score faithfulness &amp;
+        correctness concurrently, and inspect diagnostics in an interactive Streamlit dashboard.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/DumboDhruvi/AegisAI">View on GitHub</a>
+        <a class="btn btn-secondary" href="https://github.com/DumboDhruvi/AegisAI/releases">Releases</a>
+        <a class="btn btn-secondary" href="#quickstart">Quickstart</a>
+        <a class="btn btn-secondary" href="#api">API Reference</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="features">
+      <h2>Core Capabilities</h2>
+      <p class="lead">
+        Built with clean layered architecture (API, Services, Domain, Infrastructure) and
+        deterministic offline fallbacks so every workflow runs reliably with or without external API keys.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>M1 · Evaluation Datasets</h3>
+          <p>Strict Pydantic v2 schema validation for JSON/JSONL datasets with tagging and isolated rejection diagnostics.</p>
+        </div>
+        <div class="card">
+          <h3>M2 · RAG Pipeline</h3>
+          <p>Document parsing, configurable chunking, deterministic embeddings, cosine-similarity vector store, and grounded synthesis.</p>
+        </div>
+        <div class="card">
+          <h3>M3 · Evaluation Engine</h3>
+          <p>Concurrent single &amp; batch scoring across Faithfulness, Correctness, and Answer Relevance with customizable thresholds.</p>
+        </div>
+        <div class="card">
+          <h3>Interactive Dashboard</h3>
+          <p>Streamlit UI covering dataset validation, RAG ingestion/query playground, and batch evaluation charts.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>Quickstart</h2>
+      <p class="lead">Install locally and launch either the Streamlit dashboard or the FastAPI backend in seconds.</p>
+      <pre class="code-block">git clone https://github.com/DumboDhruvi/AegisAI.git
+cd AegisAI
+python3 -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install -e ".[dev,ui]"
+
+# Launch interactive Streamlit dashboard (no API key needed)
+streamlit run app.py
+
+# Or launch the FastAPI REST server
+uvicorn aegis.api.main:app --reload</pre>
+    </section>
+
+    <section id="api">
+      <h2>REST API Endpoints</h2>
+      <p class="lead">All endpoints are versioned under <code>/api/v1</code> with interactive OpenAPI docs served at <code>/docs</code>.</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Method</th>
+            <th>Path</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>GET</code></td><td><code>/health</code></td><td>Health check, environment, and version</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/datasets/validate</code></td><td>Validate structured evaluation case records</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/datasets/validate-raw</code></td><td>Parse and validate raw JSON/JSONL dataset strings</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/rag/ingest</code></td><td>Parse, chunk, embed, and index documents</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/rag/query</code></td><td>Retrieve relevant chunks and generate grounded answers</td></tr>
+          <tr><td><code>GET</code></td><td><code>/api/v1/rag/stats</code></td><td>Inspect indexed vector chunk count</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/evaluate/case</code></td><td>Evaluate a single AI response</td></tr>
+          <tr><td><code>POST</code></td><td><code>/api/v1/evaluate/batch</code></td><td>Run concurrent batch evaluation with pass-rate summary</td></tr>
+          <tr><td><code>GET</code></td><td><code>/api/v1/evaluate/metrics</code></td><td>List configured metrics and default thresholds</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="docs">
+      <h2>Engineering Documentation</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>ADRs</h3>
+          <p>Architecture decisions covering scaffolding, dataset schemas, RAG pipeline, and evaluation metrics in <code>docs/adr/</code>.</p>
+        </div>
+        <div class="card">
+          <h3>Roadmap</h3>
+          <p>Full 15-module roadmap tracking progress from evaluation datasets through observability, security, and cloud deployment.</p>
+        </div>
+        <div class="card">
+          <h3>CI &amp; Quality Gates</h3>
+          <p>GitHub Actions runs <code>ruff check</code>, <code>ruff format --check</code>, strict <code>mypy</code>, and <code>pytest</code> on Python 3.11 &amp; 3.12.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <span>© 2026 AegisAI · Licensed under the MIT License</span>
+    <span>
+      <a href="https://github.com/DumboDhruvi/AegisAI">Repository</a> ·
+      <a href="https://github.com/DumboDhruvi/AegisAI/blob/main/CHANGELOG.md">Changelog</a> ·
+      <a href="https://github.com/DumboDhruvi/AegisAI/blob/main/docs/roadmap.md">Roadmap</a>
+    </span>
+  </footer>
+</body>
+</html>
